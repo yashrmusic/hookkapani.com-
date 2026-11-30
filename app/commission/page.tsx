@@ -35,7 +35,7 @@ export default function CommissionPage() {
               Call +91 95400 26221
             </a>
             <a
-              href="mailto:hookkapani.15@gmail.com"
+              href="mailto:contact@hookkapani.com"
               className="flex-1 flex items-center justify-center text-center py-3 px-6 border border-border text-sm font-medium tracking-wide hover:border-accent hover:text-accent transition-colors min-h-[44px]"
             >
               Email the studio
