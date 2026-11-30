@@ -116,7 +116,7 @@ const siteJsonLd = {
       image: `${SITE_URL}${DEFAULT_OG_IMAGE.url}`,
       description:
         "Kinetic sculpture and art installation studio in New Delhi, India. Designs, engineers, fabricates and installs large-scale sculptures for restaurants, hotels, malls and public spaces.",
-      email: "hookkapani.15@gmail.com",
+      email: "contact@hookkapani.com",
       telephone: "+91-9540026221",
       address: {
         "@type": "PostalAddress",
