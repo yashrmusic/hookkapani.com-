@@ -75,8 +75,8 @@ export function Footer() {
             <ul className="space-y-2 text-muted-foreground">
               <li>New Delhi, India</li>
               <li>
-                <a href="mailto:hookkapani.15@gmail.com" className="hover:text-accent transition-colors">
-                  hookkapani.15@gmail.com
+                <a href="mailto:contact@hookkapani.com" className="hover:text-accent transition-colors">
+                  contact@hookkapani.com
                 </a>
               </li>
               <li>
