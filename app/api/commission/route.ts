@@ -324,7 +324,7 @@ export async function POST(request: NextRequest) {
   const smtpPass = getEnv('SMTP_PASS');
   const smtpFrom = getEnv('SMTP_FROM_EMAIL');
   const smtpConfigured = Boolean(smtpHost && smtpUser && smtpPass);
-  const recipientEmail = getEnv('COMMISSION_TO_EMAIL') || 'hookkapani.15@gmail.com';
+  const recipientEmail = getEnv('COMMISSION_TO_EMAIL') || 'contact@hookkapani.com';
 
   let delivered = false;
   const deliveryErrors: string[] = [];
