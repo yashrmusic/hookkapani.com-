@@ -22,7 +22,17 @@ function PortfolioBody({ isPrintMode, isCaptureMode }: { isPrintMode: boolean; i
       {!isCaptureMode && <AutoPrint />}
       <div className="h-screen flex flex-col justify-between items-start border-b-2 border-black pb-8 mb-16 break-after-page section-page">
         <div className="mt-20">
-          <h1 className="text-9xl font-bold tracking-tighter mb-4" style={{ fontFamily: 'var(--font-cormorant-garamond), serif' }}>H/K<span className="sr-only"> — Hookkapaani Studio portfolio of selected works</span></h1>
+          <h1 className="mb-4">
+            <Image
+              src="/images/hookkapani-logo-red.png"
+              alt="Hookkapani"
+              width={1119}
+              height={246}
+              priority
+              className="h-24 md:h-32 w-auto"
+            />
+            <span className="sr-only"> — Hookkapaani Studio portfolio of selected works</span>
+          </h1>
           <p className="text-4xl font-light tracking-widest uppercase">Hookkapaani Studio</p>
         </div>
 
@@ -73,7 +83,13 @@ function PortfolioBody({ isPrintMode, isCaptureMode }: { isPrintMode: boolean; i
       </div>
 
       <div className="mt-24 pt-12 border-t-2 border-black break-before-page flex flex-col items-center justify-center text-center h-[50vh] section-page">
-        <p className="text-8xl font-bold mb-8" style={{ fontFamily: 'var(--font-cormorant-garamond), serif' }}>H/K</p>
+        <Image
+          src="/images/hookkapani-logo-red.png"
+          alt="Hookkapani"
+          width={1119}
+          height={246}
+          className="h-20 md:h-24 w-auto mb-8"
+        />
         <p className="text-xl mb-2 font-serif">contact@hookkapani.com</p>
         <p className="text-xl font-serif">+91-9540026221</p>
         <p className="mt-12 text-sm text-gray-600 uppercase tracking-widest">© Hookkapaani Studio</p>
