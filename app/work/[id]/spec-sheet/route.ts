@@ -59,7 +59,7 @@ export async function GET(_: Request, { params }: Params) {
     { text: 'Availability', size: 13, bold: true, gapBefore: 16 },
     { text: 'Confirmed directly with the studio on enquiry.', size: 11.5 },
     { text: 'Studio contact', size: 13, bold: true, gapBefore: 16 },
-    { text: 'hookkapani.15@gmail.com  ·  +91 95400 26221  ·  New Delhi, India', size: 11.5 },
+    { text: 'contact@hookkapani.com  ·  +91 95400 26221  ·  New Delhi, India', size: 11.5 },
     { text: `hookkapani.com${artworkUrl(artwork)}`, size: 10, color: [0.45, 0.45, 0.45], gapBefore: 10 }
   );
 
