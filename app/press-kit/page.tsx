@@ -126,7 +126,7 @@ export default function PressKitPage() {
 
         <section className="mb-10 border border-border p-6 bg-card/30">
           <h2 className="text-title mb-4">Media Contact</h2>
-          <p className="text-sm">Email: <a className="text-accent" href="mailto:hookkapani.15@gmail.com">hookkapani.15@gmail.com</a></p>
+          <p className="text-sm">Email: <a className="text-accent" href="mailto:contact@hookkapani.com">contact@hookkapani.com</a></p>
           <p className="text-sm">Phone: <a className="text-accent" href="tel:+919540026221">+91 95400 26221</a></p>
           <p className="text-sm">Location: New Delhi, India</p>
         </section>
