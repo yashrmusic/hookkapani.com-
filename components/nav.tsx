@@ -2,6 +2,7 @@
 
 import { useState, useEffect, useRef, useCallback } from 'react';
 import Link from 'next/link';
+import Image from 'next/image';
 import { usePathname } from 'next/navigation';
 import { MagneticButton } from '@/components/magnetic-button';
 
@@ -90,10 +91,17 @@ export function Nav() {
           {/* Logo */}
           <Link
             href="/"
-            className="text-xl sm:text-2xl font-bold tracking-tighter hover:text-accent transition-colors min-h-[44px] min-w-[44px] flex items-center"
-            style={{ color: '#fafafa', textShadow: '0 1px 3px rgba(0,0,0,0.5)' }}
+            aria-label="Hookkapani home"
+            className="min-h-[44px] min-w-[44px] flex items-center"
           >
-            H/K
+            <Image
+              src="/images/hookkapani-logo-red.png"
+              alt="Hookkapani"
+              width={1119}
+              height={246}
+              priority
+              className="h-7 sm:h-8 md:h-9 w-auto object-contain"
+            />
           </Link>
 
           {/* Desktop Nav — only visible on lg (1024px+) */}
