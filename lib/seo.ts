@@ -13,7 +13,7 @@ export const FOUNDER_ID = `${SITE_URL}/#founder`;
 export const SITE_ALTERNATE_NAMES = ['Hookkapani', 'Hookkapani Studio'];
 
 /** Homepage title and description: what the studio makes, for whom, and where. */
-export const HOME_TITLE = 'Hookkapani | Kinetic Sculpture & Art Installations, New Delhi';
+export const HOME_TITLE = 'Hookkapani | Kinetic Sculpture Studio in New Delhi, India';
 export const HOME_DESCRIPTION =
   'Kinetic sculptures and art installations for restaurants, hotels, malls and public spaces, designed, engineered, built and installed by one New Delhi studio.';
 

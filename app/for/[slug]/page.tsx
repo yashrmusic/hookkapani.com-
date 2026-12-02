@@ -3,7 +3,7 @@ import Image from 'next/image';
 import Link from 'next/link';
 import { notFound } from 'next/navigation';
 import { artworks, getArtworkById } from '@/data/artworks';
-import { sizeLabel, isMoving } from '@/lib/artwork-utils';
+import { artworkUrl, sizeLabel, isMoving } from '@/lib/artwork-utils';
 import type { Artwork } from '@/data/artworks';
 import { audiencePages, getAudiencePage } from '@/data/audience-pages';
 import { StudioFaq } from '@/components/studio-faq';
@@ -31,7 +31,7 @@ export async function generateMetadata({ params }: PageProps): Promise<Metadata>
 function WorkCard({ artwork, priceCta }: { artwork: Artwork; priceCta?: boolean }) {
   return (
     <div className="border border-border bg-card/30 flex flex-col">
-      <Link href={`/work/${artwork.id}`} className="group block">
+      <Link href={artworkUrl(artwork)} className="group block">
         <div className="relative w-full overflow-hidden bg-secondary" style={{ aspectRatio: artwork.aspectRatio || '3/4' }}>
           <Image
             src={artwork.imageUrl}

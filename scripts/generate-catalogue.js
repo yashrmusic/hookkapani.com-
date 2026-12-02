@@ -46,7 +46,7 @@ const html = `<!DOCTYPE html>
 <html lang="en">
 <head>
 <meta charset="UTF-8" />
-<title>Hookkapaani — Artwork Catalogue (Locked Reference)</title>
+<title>Hookkapani — Artwork Catalogue (Locked Reference)</title>
 <style>
   * { margin: 0; padding: 0; box-sizing: border-box; }
   body { background: #0a0a0a; color: #fff; font-family: system-ui, sans-serif; padding: 40px; }

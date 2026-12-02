@@ -7,6 +7,7 @@ import { useSearchParams } from 'next/navigation';
 import { Suspense } from 'react';
 import { AutoPrint } from '@/components/auto-print';
 import { artworkAlt } from '@/lib/seo';
+import { artworkUrl } from '@/lib/artwork-utils';
 
 function PortfolioInner() {
   const searchParams = useSearchParams();
@@ -31,9 +32,9 @@ function PortfolioBody({ isPrintMode, isCaptureMode }: { isPrintMode: boolean; i
               priority
               className="h-24 md:h-32 w-auto"
             />
-            <span className="sr-only"> — Hookkapaani Studio portfolio of selected works</span>
+            <span className="sr-only"> — Hookkapani Studio portfolio of selected works</span>
           </h1>
-          <p className="text-4xl font-light tracking-widest uppercase">Hookkapaani Studio</p>
+          <p className="text-4xl font-light tracking-widest uppercase">Hookkapani Studio</p>
         </div>
 
         <div className="w-full flex justify-between items-end text-sm uppercase tracking-wider">
@@ -74,7 +75,7 @@ function PortfolioBody({ isPrintMode, isCaptureMode }: { isPrintMode: boolean; i
 
             <div className="border-t border-black pt-3">
               <h3 className="text-xl font-bold uppercase" style={{ fontFamily: 'var(--font-cormorant-garamond), serif' }}>
-                <Link href={`/work/${artwork.id}`}>{artwork.title}</Link>
+                <Link href={artworkUrl(artwork)}>{artwork.title}</Link>
               </h3>
               <p className="text-sm font-medium text-gray-600 uppercase tracking-wide text-xs mb-2">{artwork.category} · {artwork.materials.join(', ')}</p>
             </div>
@@ -92,7 +93,7 @@ function PortfolioBody({ isPrintMode, isCaptureMode }: { isPrintMode: boolean; i
         />
         <p className="text-xl mb-2 font-serif">contact@hookkapani.com</p>
         <p className="text-xl font-serif">+91-9540026221</p>
-        <p className="mt-12 text-sm text-gray-600 uppercase tracking-widest">© Hookkapaani Studio</p>
+        <p className="mt-12 text-sm text-gray-600 uppercase tracking-widest">© Hookkapani Studio</p>
       </div>
 
       <style jsx global>{`
@@ -150,7 +151,7 @@ function PortfolioBody({ isPrintMode, isCaptureMode }: { isPrintMode: boolean; i
       {/* Floating Download Button */}
       <a
         href="/portfolio.pdf"
-        download="Hookkapaani_Portfolio.pdf"
+        download="Hookkapani_Portfolio.pdf"
         className="fixed bottom-8 right-8 bg-black text-white px-6 py-4 rounded-full print:hidden z-50 hover:bg-neutral-800 transition-all shadow-2xl font-bold uppercase tracking-widest text-sm flex items-center gap-3 border border-white/10 group active:scale-95"
       >
         <svg
