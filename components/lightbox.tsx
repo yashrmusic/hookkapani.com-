@@ -5,6 +5,7 @@ import Image from 'next/image';
 import { ShareButton } from './share-button';
 import type { Artwork } from '../data/artworks';
 import { artworkAlt } from '@/lib/seo';
+import { artworkUrl } from '@/lib/artwork-utils';
 
 /* 3D viewer removed 2026-10-19 (dead code — no artwork has a model;
    its ~990 KB chunk broke the perf-budget check). */
@@ -190,7 +191,7 @@ export function Lightbox({
         <ShareButton
           title={artwork.title}
           text={artwork.title}
-          url={`/work/${artwork.id}`}
+          url={artworkUrl(artwork)}
           variant="icon"
         />
 
@@ -348,7 +349,7 @@ export function Lightbox({
               {currentIndex + 1} <span className="text-white/60">/</span> {allArtworks.length}
             </span>
             <a
-              href={`/work/${artwork.id}`}
+              href={artworkUrl(artwork)}
               className="text-[10px] font-mono tracking-[0.2em] uppercase text-accent-bright hover:text-accent-bright/80 transition-colors"
               onClick={(e) => e.stopPropagation()}
             >
